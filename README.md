@@ -82,10 +82,10 @@ Uses the classic `iris.csv` dataset with 150 samples and 5 columns:
 
 * Mix of **analytical** and **artistic** visualizations
 * Unique combination of *Chernoff faces* and *Stick figures*
-* Fully custom Matplotlib style with Comic Sans typography 😄
-* Great example for data visualization learners
-
+* Fully custom Matplotlib style with Comic Sans typography
+* 
 ---
+
 
 
 
